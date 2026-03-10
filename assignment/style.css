@@ -1,0 +1,95 @@
+body{
+//background-color:rgb(207 247 249);
+background-color:#f4f4f4;
+font-family:Arial Unicode MS;
+font-size:15px;
+
+}
+h3{
+text-align:center;
+color:green;
+}
+#wrapper{
+width:90%;
+height:auto;
+//border:1px solid red;
+margin:auto;
+background-color:#fff;
+display: flex;
+gap: 20px;
+padding: 10px 0;
+
+}
+#left{
+border:1px solid;
+width:65%;
+float:left;
+margin-left:20px;
+padding:20px;
+flex:2;
+}
+#right{
+border:1px solid ;
+width:32%;
+float:left;
+padding:20px;
+margin-right:20px;
+flex:1;
+text-align:justify;
+}
+#footer{
+width:90%;
+margin:auto;
+background-color:#fff;
+border:1px solid ;
+padding: 1px;
+text-align:center;
+}
+
+
+@media (max-width: 768px) {
+#wrapper {
+ flex-direction:column;
+}
+}
+
+#processform{
+width:50%;
+height:auto;
+//border:1px solid red;
+margin:auto;
+background-color:#fff;
+display: flex;
+gap: 20px;
+padding: 10px 10px;
+//text-align:center;		
+}
+
+#username{
+border:2px solid;
+border-radius:5px;	
+padding:4px;
+}
+
+#email{
+border:2px solid;
+border-radius:5px;	
+padding:4px;
+}
+#rad{
+border:2px solid;
+border-radius:5px;	
+padding:4px;
+background-color:none;
+}
+
+#form-results{
+width:50%;
+height:auto;
+margin:auto;
+background-color:#fff;
+display: flex;
+gap: 20px;
+padding: 10px 10px;
+	
+}
